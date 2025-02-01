@@ -9,6 +9,7 @@ Welcome to the Publish WebAPI_ASPNet_to Microsoft Azure wiki!
 
 # **Demo and guide to publish WebAPI to Azure:**
 
+![image](https://github.com/user-attachments/assets/4f7c0812-ca71-4d63-9250-673cb1305fa8)
 
 
 
