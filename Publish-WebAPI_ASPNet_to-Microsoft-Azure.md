@@ -18,10 +18,10 @@ Welcome to the Publish WebAPI_ASPNet_to Microsoft Azure wiki!
 
 # Techniques used in this project:  
 
-✔ Create Azure SQL Database
-✔ Implementing WebAPI built using ASP.net EF core.  
-✔ Handling HTTP Request(Post, GET, PUT, DELETE)
-✔ Publish WebAPI to App service, and Azure API management
+✔ Create Azure SQL Database  
+✔ Implementing WebAPI built using ASP.net EF core.   
+✔ Handling HTTP Request(Post, GET, PUT, DELETE)  
+✔ Publish WebAPI to App service, and Azure API management  
 
 
 # ERD structure:  
@@ -53,7 +53,7 @@ Password: you choose a secure password.
 
 * 3. Click Review + Create → Click Create.
 
-► 2. copy connection string from Azure SQL Database, edit file  
+► **2. copy connection string from Azure SQL Database, edit file**  
 ![image](https://github.com/user-attachments/assets/d96d335f-63de-4b2c-a6f0-1cb2723057c2)  
 
 ![image](https://github.com/user-attachments/assets/63f8fef6-07d8-4ac9-b08c-8b1d48f7c342)  
@@ -95,14 +95,14 @@ create API success:
 Publish  (you can select using Github if needed)
 ![image](https://github.com/user-attachments/assets/ebefe43c-c0d5-4a66-8429-1cdf6230d39d)
 
-► 5 Link API manament on Azure  
+► **5 Link API manament on Azure**  
 
 Go to Azure -> App Service -> select WebAPI that create in step 4 above.  
 **Do link API management**  
 
 ![image](https://github.com/user-attachments/assets/27ee6459-7e49-4061-b93a-cb6cf7371853)
 
-► 6 Publish again, for all of APIs mapping API manament on Azure  
+► **6 Publish again, for all of APIs mapping API manament on Azur**e  
 Connect API success on Azure:  
 ![image](https://github.com/user-attachments/assets/8ba49e1a-dac6-412a-91c1-58e842a47144)
 
@@ -115,7 +115,7 @@ https://webapiportal20250201095001.azurewebsites.net/swagger/index.html
 ![image](https://github.com/user-attachments/assets/3e86d263-1721-4a54-8995-21e8279d1561)
 
 
-► 8. Using Postman to test connect API:
+► **8. Using Postman to test connect API**:
 
 ![image](https://github.com/user-attachments/assets/7d6e1ba5-b31d-414d-9464-3000c8e3e017)
 
