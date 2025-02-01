@@ -18,10 +18,11 @@ Welcome to the Publish WebAPI_ASPNet_to Microsoft Azure wiki!
 
 # Techniques used in this project:  
 
+✔ Create Azure SQL Database
 ✔ Implementing WebAPI built using ASP.net EF core.  
 ✔ Handling HTTP Request(Post, GET, PUT, DELETE)
-✔ Database  MS SQL server Azure
-✔ Test webAPI with 2 simple web page such as HTML page, ASP.net page  
+✔ Publish WebAPI to App service, and Azure API management
+
 
 # ERD structure:  
 
@@ -35,13 +36,13 @@ Welcome to the Publish WebAPI_ASPNet_to Microsoft Azure wiki!
 ## Getting started  
 
 
-#1. Create SQL Database on Microsoft Azure;
+► **1. Create SQL Database on Microsoft Azure;**
 Go to Azure Portal → SQL Databases → Create SQL Database
 
 ![image](https://github.com/user-attachments/assets/4d4f5469-0020-47b9-9a48-973f72fc4eca)
 
-1. Search for SQL Database → Click Create
-2. Fill in the details:
+* 1. Search for SQL Database → Click Create
+* 2. Fill in the details:
 Database Name: Example: university_db.
 Server: Click Create new → Fill in:
 Server name: Example: universityserver
@@ -50,14 +51,17 @@ Authentication: Use SQL Authentication.
 Admin Login: Example: adminuser
 Password: you choose a secure password.
 
-3. Click Review + Create → Click Create.
+* 3. Click Review + Create → Click Create.
 
-#2. copy connection string from Azure SQL Database, edit file  
+► 2. copy connection string from Azure SQL Database, edit file  
 ![image](https://github.com/user-attachments/assets/d96d335f-63de-4b2c-a6f0-1cb2723057c2)  
 
 ![image](https://github.com/user-attachments/assets/63f8fef6-07d8-4ac9-b08c-8b1d48f7c342)  
 
-#3. Create table Student and insert some data to Azure SQL Database.  
+**2.B Edit source to use Swagger on production environment**  
+![image](https://github.com/user-attachments/assets/18f75091-9e30-4b10-b626-1dbd999c20a0)
+
+► **3. Create table Student and insert some data to Azure SQL Database.**  
 2 options : do Manually or Package Manager Console (PMC)  
 
 ![image](https://github.com/user-attachments/assets/8e835cc3-04e5-49c5-8885-1dc09158ba00)
@@ -66,7 +70,7 @@ Run the following commands in Package Manager Console (PMC) in Visual Studio:
 `Add-Migration InitialCreate`
 `Update-Database`
 
-#4. Publish Project WebAPI on your Visual Studio
+► **4. Publish Project WebAPI on your Visual Studio**
 
 ![image](https://github.com/user-attachments/assets/8795299a-19fc-4306-b8a7-7f94155b8177)
 
@@ -91,26 +95,32 @@ create API success:
 Publish  (you can select using Github if needed)
 ![image](https://github.com/user-attachments/assets/ebefe43c-c0d5-4a66-8429-1cdf6230d39d)
 
-#5 Link API manament on Azure  
+► 5 Link API manament on Azure  
 
 Go to Azure -> App Service -> select WebAPI that create in step 4 above.  
 **Do link API management**  
 
 ![image](https://github.com/user-attachments/assets/27ee6459-7e49-4061-b93a-cb6cf7371853)
 
+► 6 Publish again, for all of APIs mapping API manament on Azure  
+Connect API success on Azure:  
+![image](https://github.com/user-attachments/assets/8ba49e1a-dac6-412a-91c1-58e842a47144)
 
-► 5. It run automatically and open the Web API website:  
+
+► **7. open browser, connect Swagger page:**
+
 Run success:  
-https://webapiportal20250201095001.azurewebsites.net/swagger/index.html
+
+https://webapiportal20250201095001.azurewebsites.net/swagger/index.html  
 ![image](https://github.com/user-attachments/assets/3e86d263-1721-4a54-8995-21e8279d1561)
 
 
-► 6. Using Postman to test connect API:
+► 8. Using Postman to test connect API:
 
 ![image](https://github.com/user-attachments/assets/7d6e1ba5-b31d-414d-9464-3000c8e3e017)
 
 
 **Tutorial:**  
-https://learn.microsoft.com/en-us/aspnet/web-api/overview/getting-started-with-aspnet-web-api/using-web-api-with-aspnet-web-forms
+
 
 **Thank you for reviewing the guide! If you have any questions or need clarification, feel free to ask. Your feedback is always welcome to help improve the material.**
